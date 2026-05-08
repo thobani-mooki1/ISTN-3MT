@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "327472501092",
+    "project_id": "clinicqueue-e302e",
+    "storage_bucket": "clinicqueue-e302e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327472501092:android:5c080b548453cf747caa71",
+        "android_client_info": {
+          "package_name": "com.example.clinicqueue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJBkj7YVlhKNqXujNQufu7YblhGp8QJZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
